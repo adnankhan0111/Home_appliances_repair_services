@@ -1,0 +1,307 @@
+.navbar-nav a:hover {
+    color: blue;
+}
+
+.typewrite { text-decoration: none;}
+
+.card:hover {
+    background-color: #FF8A1D;
+    color: white
+}
+
+.card {
+    box-shadow: 2px 2px 2px 2px grey;
+    border-radius: 0px
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+}
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.form-group textarea {
+    resize: vertical;
+}
+.form-group input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.form-group input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+#mqr{
+    height:1000px;
+    overflow-x: auto;
+}
+
+#mqr p a{
+text-decoration: none;
+
+}
+
+
+.search-container {
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.search-bar {
+    flex: 1;
+    padding: 10px;
+    margin: 0 10px;
+    border: 2px solid #007bff; /* Blue border */
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-bar:focus {
+    border-color: #0056b3; /* Darker blue when focused */
+}
+
+.search-button {
+    padding: 10px 20px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: #b30000; /* Darker red on hover */
+}
+
+@media (max-width: 600px) {
+    .search-container {
+        display: flex;
+        align-items: center;
+        background-color: #fff;
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        min-width: 280px;
+        width: calc(100% - 40px); /* Adjusted width */
+        margin: 0 10px; /* Add some margin for better spacing */
+        box-sizing: border-box; /* Ensure padding is included in width */
+    }
+
+    .icon {
+        font-size: 1.5rem;
+        margin-right: 10px;
+    }
+
+    .search-bar {
+        flex: 1;
+        padding: 10px;
+        border: 2px solid #007bff; /* Blue border */
+        border-radius: 5px;
+        outline: none;
+        transition: border-color 0.3s;
+        font-size: 1rem;
+        min-width: 0; /* Allow the search bar to shrink if needed */
+        width: calc(100% - 140px); /* Adjusted width */
+        box-sizing: border-box; /* Ensure padding is included in width */
+    }
+
+    .search-button {
+        padding: 10px;
+        color: #fff;
+        background-color: red; /* Red background */
+        border: none;
+        border-radius: 5px;
+        cursor: pointer; /* Add cursor pointer */
+        transition: background-color 0.3s;
+        font-size: 1rem;
+        min-width: 50px; /* Adjusted width */
+        margin-left: 10px; /* Add some margin for better spacing */
+        box-sizing: border-box; /* Ensure padding is included in width */
+        pointer-events: auto; /* Ensure the button is clickable */
+    }
+}
+
+
+
+
+
+
+
+/*Code for button*/
+.call-button {
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    z-index: 1000;
+    transition: transform 0.3s;
+    animation: blink 5s infinite;
+}
+
+.call-button:hover {
+    transform: scale(1.1);
+}
+
+.call-button i {
+    font-size: 1.5rem; /* Adjust the icon size */
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 2;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 600px) {
+    .call-button {
+        width: 50px;
+        height: 50px;
+    }
+
+    .call-button i {
+        font-size: 1.2rem; /* Adjust the icon size for mobile */
+    }
+}
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    z-index: 1000;
+    transition: transform 0.3s;
+    animation: blink 5s infinite; /* Adjust the duration here */
+}
+
+.whatsapp-button:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-button i {
+    font-size: 1.5rem; /* Adjust the icon size */
+}
+
+@keyframes blink {
+    0%, 100% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0;
+    }
+}
+
+/* Mobile Styles */
+@media (max-width: 600px) {
+    .whatsapp-button {
+        width: 50px;
+        height: 50px;
+    }
+
+    .whatsapp-button i {
+        font-size: 1.2rem; /* Adjust the icon size for mobile */
+    }
+}
+
+
+
+
+/*Code for button*/
+.img-button {
+    position: fixed;
+    bottom: 100px;
+    left: 20px;
+    background-color: red;
+    color: white;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    z-index: 1000;
+   
+}
+
+.img-button:hover {
+    transform: scale(1.1);
+}
+
+.img-button{
+    font-size: 1.5rem; /* Adjust the icon size */
+}
+
+
+/* Mobile Styles */
+@media (max-width: 600px) {
+    .img-button {
+        width: 40px;
+        height: 40px;
+        bottom: 80px;
+        
+    
+    }
+
+    
+}
+
+.carousel-container {
+    width: 100%;
+   
+}
+
+
+/* For mobile, it will stay 100% width */
+.carousel-item img {
+    width: 100%;
+    height: 500px;
+}
+
+@media (max-width: 600px) {
+    
+        .carousel-item img {
+            width: 100%;
+            height: 250px;
+        }
+    
+
+}
